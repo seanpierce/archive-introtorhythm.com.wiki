@@ -1,6 +1,6 @@
 # nginx
 
-```config
+```conf
 server {
     listen 443 ssl;
 
