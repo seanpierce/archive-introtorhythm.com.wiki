@@ -28,7 +28,7 @@
 
 | Name            | Location                |
 |:----------------|:------------------------|
-| Playlist Dirs   | ~/ezstream .            |
+| Playlist Dirs   | ~/ezstream              |
 
 -----
 
