@@ -7,8 +7,8 @@ server {
     client_max_body_size 200M;
     server_name introtorhythm.com;
 
-    ssl_certificate /etc/nginx/ssl/introtorhythm_com.crt;
-    ssl_certificate_key /etc/nginx/ssl/introtorhythm.key;
+    ssl_certificate path/to/cert.crt;
+    ssl_certificate_key path/to/key.key;
 
     ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
     ssl_prefer_server_ciphers on;
@@ -18,7 +18,7 @@ server {
     location = /favicon.ico { access_log off; log_not_found off; }
 
     location /static/ {
-       alias /home/seanpierce/django-apps/introtorhythm.com/static/;
+       alias path/to/static/;
        expires modified +1w;
     }
 
@@ -29,7 +29,7 @@ server {
 
     location / {
         include proxy_params;
-        proxy_pass http://unix:/home/seanpierce/django-apps/introtorhythm.com/introtorhythm.sock;
+        proxy_pass http://unix:/path/to/introtorhythm.sock;
     }
 
     location /stream {
