@@ -105,13 +105,13 @@ server {
     </limits>
     <authentication>
         <!-- Sources log in with username 'source' -->
-        <source-password>pa55word</source-password>
+        <source-password>******</source-password>
         <!-- Relays log in with username 'relay' -->
-        <relay-password>do*not*use</relay-password>
+        <relay-password>*******</relay-password>
 
         <!-- Admin logs in with the username given below -->
         <admin-user>admin</admin-user>
-        <admin-password>throbbinggristle</admin-password>
+        <admin-password>********</admin-password>
     </authentication>
 
     <!-- set the mountpoint for a shoutcast source to use, the default if not
