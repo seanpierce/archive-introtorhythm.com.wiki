@@ -223,6 +223,20 @@ server {
         <mp3-metadata-interval>4096</mp3-metadata-interval>
     </mount>
 
+   <mount type="normal">
+        <mount-name>/scheduler</mount-name>
+        <fallback-mount>/ezstream</fallback-mount>
+        <fallback-override>1</fallback-override>
+        <fallback-when-full>1</fallback-when-full>
+        <stream-name>Intro To Rhythm, Live</stream-name>
+        <stream-description>ITR is a freeform mix series and internet radio station.</stream-description>
+        <stream-url>https://introtorhythm.com/scheduler</stream-url>
+        <type>application/mp3</type>
+        <subtype>mp3</subtype>
+        <burst-size>65536</burst-size>
+        <mp3-metadata-interval>4096</mp3-metadata-interval>
+    </mount>
+
     <mount type="normal">
         <mount-name>/test.ogv</mount-name>
         <username>****</username>
