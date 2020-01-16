@@ -1,6 +1,6 @@
 # Show Scheduler
 
-The [ezstream show scheduler](https://github.com/seanpierce/ezstream_show_scheduler) is a project that automates ezstream processes allowing for the ability to upload and stream files on a schedule. The process is executed by a cron job which lives on the Ubuntu server on which the main application is hosted. The cron expression can be created or edited by executing `crontab -e` on the server. The output should look like this:
+The [introtorhythm_scheduler application](https://github.com/seanpierce/introtorhythm_scheduler) is a project that automates ezstream processes allowing for the ability to upload and stream files on a schedule. The process is executed by a cron job which lives on the Ubuntu server on which the main application is hosted. The cron expression can be created or edited by executing `crontab -e` on the server. The output should look like this:
 
 ```
 # Edit this file to introduce tasks to be run by cron.
