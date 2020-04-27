@@ -1,5 +1,15 @@
 # Intro To Rhythm
 
+## Stack
+
+| Key     | Value   |
+|:--------|:--------|
+| Server     | Ubuntu 16.04.5 x64    |
+| Web Server | Nginx                 |
+| Back End   | Python/ Django 2.2.10 |
+| Front End  | Vue 2.6.11            |
+| Database   | SQLite3               |
+
 ## Icecast2
 
 | Action  | Command |
