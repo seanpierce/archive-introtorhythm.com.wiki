@@ -2,8 +2,8 @@
 
 ## Stack
 
-| Key     | Value   |
-|:--------|:--------|
+| Name    | Technology |
+|:--------|:-----------|
 | Server     | Ubuntu 16.04.5 x64    |
 | Web Server | Nginx                 |
 | Back End   | Python/ Django 2.2.10 |
