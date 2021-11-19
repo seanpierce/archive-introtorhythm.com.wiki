@@ -48,3 +48,4 @@
 |:-----------------|:--------------------------------|
 | Restart nginx    | `sudo systemctl start nginx`    |
 | Restart gunicorn | `sudo systemctl start gunicorn` |
+| Restart pm2 (node) | `sudo systemctl restart pm2-[username]` |
