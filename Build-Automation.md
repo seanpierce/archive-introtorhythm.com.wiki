@@ -1,0 +1,3 @@
+# Build Automation
+
+This repository has a GitHub Action set up to manage deployments. When a commit is made in `main`, or a pull request is merged into `main`, the action will remote into the Production server via ssh. Once there, the action will pull the latest changes form `main`, and build/ update/ install anything that may be required. Once complete, the action will restart the `gunicorn` and `nginx` services.
